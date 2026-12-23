@@ -1,0 +1,9 @@
+# Sensor HUD — Session Memory (`v0.9.1`)
+
+- **Live Service**: `~/.config/systemd/user/sensor-hud-widget.service` (`~/.local/bin/sensor-hud-widget` -> `target/release/sensor-hud`).
+- **Config**: `~/.config/sensor-hud/config.json` (opacity `0.25..1.0`, scale `0.75..1.35`, `show_voltage_health`, `collapsed_sections`, `dock_*`, `tune_show_launch_luna`, optional `tune_show_wifi_powersave` defaulting `false`).
+- **Consolidated Power Profile & Luna Mode (`src/tuning/gaming.rs`, `src/render/tuning.rs`)**: `Perfil de Energía` has 4 segments (`Ahorro | Balance | Máx | Luna`), plus one compact `Abrir Amazon Luna` button (`~/.local/bin/launch-amazon-luna`, plain Chrome app, no forced VA-API flags). `Luna` sets Performance + CPU boost/max + GPU High + Caffeinate + Wi-Fi `power_save off` + `82°C` guard ceiling; selecting `Ahorro`/`Balance`/`Máx` cleanly exits Luna mode.
+- **System Helper & VA-API**: `scripts/setup-gaming-luna.sh` installs `/usr/local/libexec/sensor-hud-tune` + Polkit rule + RPM Fusion `mesa-va-drivers-freeworld` for H.264/HEVC VA-API decode.
+- **Verification**: `python3 scripts/validate-architecture.py`, `cargo test`, `cargo build --release`, and `--preview ... tuning` PNG visual checks before service restart.
+- **Color Profile (`src/tuning/color*.rs`)**: `Perfil de Color` toggle row (Normal/Luna). Generates `~/.local/share/icc/sensor-hud-luna.icc` (vcgt gamma ramp for TN) and switches it via `colormgr`; Luna mode on/off switches it automatically. Software LUT only, original EDID profile restored on Normal.
+- **Deep PowerSaver (`src/tuning/powersave.rs`)**: `Ahorro` segment snapshots and disables CPU boost, sets GPU `low`, ASPM `powersupersave`, IdeaPad `usb_charging=0` & `camera_power=0`, Wi-Fi `power_save on` (`ScanInterval=180`), GNOME animations off, brightness `<= 35%`, optional BT off, and eco polling (`>= 5s`, skipping procs/net when hidden); cleanly restores on exit to `Balance`/`Máx`/`Luna`.

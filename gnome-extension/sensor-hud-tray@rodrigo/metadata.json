@@ -1,0 +1,7 @@
+{
+  "uuid": "sensor-hud-tray@rodrigo",
+  "name": "Sensor HUD Topbar",
+  "description": "Windows-style top-bar icon to toggle the Sensor HUD edge dock and open settings.",
+  "shell-version": ["51", "50", "49", "48"],
+  "version": 1
+}

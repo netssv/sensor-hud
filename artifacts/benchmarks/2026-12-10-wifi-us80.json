@@ -1,0 +1,134 @@
+{
+  "reg": "country US: DFS-FCC",
+  "results": [
+    {
+      "label": "main",
+      "pinned": "6E:F1:7E:E3:F4:AD",
+      "link": {
+        "bssid": "6e:f1:7e:e3:f4:ad",
+        "signal_dbm": "-66",
+        "width": "80 MHz",
+        "tx": "216.1 MBit/s 80MHz HE-MCS 4 HE-NSS 1 HE-GI 0 HE-DCM 0",
+        "rx": "14.4 MBit/s MCS 1 short GI",
+        "tx_retries": "754",
+        "tx_packets": "1325"
+      },
+      "gateway": {
+        "min": 0.878,
+        "avg": 327.773,
+        "max": 1054.222,
+        "jitter": 333.428,
+        "loss_pct": 0.0
+      },
+      "wan_idle": {
+        "min": 782.853,
+        "avg": 1025.734,
+        "max": 1264.06,
+        "jitter": 113.267,
+        "loss_pct": 1.66667
+      },
+      "wan_loaded": {
+        "avg": 1138.2666666666667,
+        "p95": 1226.0,
+        "max": 1236.0,
+        "n": 45,
+        "sent": 45
+      },
+      "link_after": {
+        "bssid": "6e:f1:7e:e3:f4:ad",
+        "signal_dbm": "-53",
+        "width": "80 MHz",
+        "tx": "480.3 MBit/s 80MHz HE-MCS 9 HE-NSS 1 HE-GI 0 HE-DCM 0",
+        "rx": "14.4 MBit/s MCS 8 short GI",
+        "tx_retries": "1589",
+        "tx_packets": "6480"
+      }
+    },
+    {
+      "label": "auto",
+      "pinned": "auto",
+      "link": {
+        "bssid": "7e:f1:7e:e3:f5:01",
+        "signal_dbm": "-37",
+        "width": "80 MHz",
+        "tx": "1080.6 MBit/s 80MHz HE-MCS 10 HE-NSS 2 HE-GI 0 HE-DCM 0",
+        "rx": "1200.9 MBit/s 80MHz HE-MCS 11 HE-NSS 2 HE-GI 0 HE-DCM 0",
+        "tx_retries": "149",
+        "tx_packets": "2131"
+      },
+      "gateway": {
+        "min": 2.312,
+        "avg": 4.154,
+        "max": 7.655,
+        "jitter": 1.238,
+        "loss_pct": 0.0
+      },
+      "wan_idle": {
+        "min": 63.659,
+        "avg": 66.849,
+        "max": 73.93,
+        "jitter": 1.869,
+        "loss_pct": 0.0
+      },
+      "wan_loaded": {
+        "avg": 67.35555555555555,
+        "p95": 71.2,
+        "max": 73.5,
+        "n": 45,
+        "sent": 45
+      },
+      "link_after": {
+        "bssid": "7e:f1:7e:e3:f5:01",
+        "signal_dbm": "-37",
+        "width": "80 MHz",
+        "tx": "1080.6 MBit/s 80MHz HE-MCS 10 HE-NSS 2 HE-GI 0 HE-DCM 0",
+        "rx": "1200.9 MBit/s 80MHz HE-MCS 11 HE-NSS 2 HE-GI 0 HE-DCM 0",
+        "tx_retries": "337",
+        "tx_packets": "6868"
+      }
+    },
+    {
+      "label": "satellite",
+      "pinned": "7E:F1:7E:E3:F5:01",
+      "link": {
+        "bssid": "7e:f1:7e:e3:f5:01",
+        "signal_dbm": "-37",
+        "width": "80 MHz",
+        "tx": "1200.9 MBit/s 80MHz HE-MCS 11 HE-NSS 2 HE-GI 0 HE-DCM 0",
+        "rx": "1200.9 MBit/s 80MHz HE-MCS 11 HE-NSS 2 HE-GI 0 HE-DCM 0",
+        "tx_retries": "194",
+        "tx_packets": "2108"
+      },
+      "gateway": {
+        "min": 1.712,
+        "avg": 4.151,
+        "max": 14.889,
+        "jitter": 2.076,
+        "loss_pct": 0.0
+      },
+      "wan_idle": {
+        "min": 64.687,
+        "avg": 67.677,
+        "max": 74.628,
+        "jitter": 2.192,
+        "loss_pct": 0.0
+      },
+      "wan_loaded": {
+        "avg": 67.63777777777779,
+        "p95": 71.3,
+        "max": 71.8,
+        "n": 45,
+        "sent": 45
+      },
+      "link_after": {
+        "bssid": "7e:f1:7e:e3:f5:01",
+        "signal_dbm": "-38",
+        "width": "80 MHz",
+        "tx": "1080.6 MBit/s 80MHz HE-MCS 10 HE-NSS 2 HE-GI 0 HE-DCM 0",
+        "rx": "1200.9 MBit/s 80MHz HE-MCS 11 HE-NSS 2 HE-GI 0 HE-DCM 0",
+        "tx_retries": "408",
+        "tx_packets": "6968"
+      }
+    }
+  ]
+}

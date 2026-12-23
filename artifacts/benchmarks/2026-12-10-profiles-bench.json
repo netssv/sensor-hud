@@ -1,0 +1,504 @@
+{
+  "initial_state": {
+    "active_profile": "performance",
+    "platform_profile": "performance",
+    "gpu_mode": "high",
+    "wifi_ps": "off",
+    "cpu_max_khz": "4390414",
+    "cpu_boost": "1",
+    "gpu_sclk_mhz": 0,
+    "gpu_mclk_mhz": 1333
+  },
+  "chrome_gpu": {
+    "features": {},
+    "gl_renderer": "unknown"
+  },
+  "profiles": {
+    "Ahorro": {
+      "sysfs_state": {
+        "active_profile": "power-saver",
+        "platform_profile": "low-power",
+        "gpu_mode": "auto",
+        "wifi_ps": "on",
+        "cpu_max_khz": "2301000",
+        "cpu_boost": "1",
+        "gpu_sclk_mhz": 400,
+        "gpu_mclk_mhz": 1200
+      },
+      "ping_gateway": {
+        "target": "192.168.68.1",
+        "count": 50,
+        "received": 50,
+        "loss_pct": 0.0,
+        "min_ms": 2.34,
+        "avg_ms": 5.5,
+        "p50_ms": 5.75,
+        "p95_ms": 8.03,
+        "p99_ms": 12.94,
+        "max_ms": 14.8,
+        "jitter_ms": 2.17,
+        "spikes": 0,
+        "spike_thresh_ms": 15.0
+      },
+      "ping_1_1_1_1": {
+        "target": "1.1.1.1",
+        "count": 40,
+        "received": 40,
+        "loss_pct": 0.0,
+        "min_ms": 65.7,
+        "avg_ms": 90.84,
+        "p50_ms": 79.15,
+        "p95_ms": 139.1,
+        "p99_ms": 143.44,
+        "max_ms": 145.0,
+        "jitter_ms": 28.0,
+        "spikes": 40,
+        "spike_thresh_ms": 40.0
+      },
+      "ffmpeg_vaapi": {
+        "frames": 900,
+        "wall_s": 9.751,
+        "rtime_s": 9.416,
+        "fps": 95.6,
+        "hw": {
+          "sclk_avg_mhz": 400,
+          "sclk_peak_mhz": 400,
+          "mclk_avg_mhz": 1200,
+          "mclk_peak_mhz": 1200,
+          "gpu_busy_avg_pct": 0,
+          "gpu_temp_peak_c": 42.0,
+          "cpu_avg_mhz": 1574.9,
+          "cpu_peak_mhz": 2236.6,
+          "cpu_temp_peak_c": 45.8
+        }
+      },
+      "glxgears": {
+        "fps_samples": [
+          6348.0
+        ],
+        "fps": 6348.0,
+        "hw": {
+          "sclk_avg_mhz": 1763.2,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 810.5,
+          "mclk_peak_mhz": 1200,
+          "gpu_busy_avg_pct": 25.2,
+          "gpu_temp_peak_c": 45.0,
+          "cpu_avg_mhz": 2137.3,
+          "cpu_peak_mhz": 2270.7,
+          "cpu_temp_peak_c": 45.9
+        }
+      },
+      "ffmpeg_cpu": {
+        "frames": 900,
+        "wall_s": 9.669,
+        "rtime_s": 9.416,
+        "fps": 95.6,
+        "hw": {
+          "sclk_avg_mhz": 443.8,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 1193.8,
+          "mclk_peak_mhz": 1200,
+          "gpu_busy_avg_pct": 3.5,
+          "gpu_temp_peak_c": 45.0,
+          "cpu_avg_mhz": 1641.4,
+          "cpu_peak_mhz": 2270.4,
+          "cpu_temp_peak_c": 46.6
+        }
+      },
+      "chrome": {
+        "vendor": "Google Inc. (AMD)",
+        "renderer": "ANGLE (AMD, AMD Radeon Graphics (radeonsi renoir ACO), OpenGL ES 3.2)",
+        "webcodecs_h264_hw": true,
+        "webcodecs_vp9_hw": true,
+        "frames": 120,
+        "fps": 126.8,
+        "avg_ms": 7.89,
+        "p50_ms": 7.7,
+        "p95_ms": 8.9,
+        "p99_ms": 9.1,
+        "max_ms": 11.8,
+        "jitter_ms": 0.43,
+        "js_ms": 97.4,
+        "hw": {
+          "sclk_avg_mhz": 1317.7,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 900,
+          "mclk_peak_mhz": 1200,
+          "gpu_busy_avg_pct": 22.9,
+          "gpu_temp_peak_c": 52.0,
+          "cpu_avg_mhz": 1908.1,
+          "cpu_peak_mhz": 2270.5,
+          "cpu_temp_peak_c": 49.6
+        }
+      }
+    },
+    "Balance": {
+      "sysfs_state": {
+        "active_profile": "balanced",
+        "platform_profile": "balanced",
+        "gpu_mode": "auto",
+        "wifi_ps": "on",
+        "cpu_max_khz": "4390414",
+        "cpu_boost": "1",
+        "gpu_sclk_mhz": 400,
+        "gpu_mclk_mhz": 1200
+      },
+      "ping_gateway": {
+        "target": "192.168.68.1",
+        "count": 50,
+        "received": 50,
+        "loss_pct": 0.0,
+        "min_ms": 2.42,
+        "avg_ms": 5.86,
+        "p50_ms": 6.28,
+        "p95_ms": 8.05,
+        "p99_ms": 9.7,
+        "max_ms": 10.6,
+        "jitter_ms": 1.93,
+        "spikes": 0,
+        "spike_thresh_ms": 15.0
+      },
+      "ping_1_1_1_1": {
+        "target": "1.1.1.1",
+        "count": 40,
+        "received": 40,
+        "loss_pct": 0.0,
+        "min_ms": 64.7,
+        "avg_ms": 67.44,
+        "p50_ms": 66.45,
+        "p95_ms": 70.62,
+        "p99_ms": 73.13,
+        "max_ms": 74.5,
+        "jitter_ms": 2.84,
+        "spikes": 40,
+        "spike_thresh_ms": 40.0
+      },
+      "ffmpeg_vaapi": {
+        "frames": 900,
+        "wall_s": 5.506,
+        "rtime_s": 5.311,
+        "fps": 169.5,
+        "hw": {
+          "sclk_avg_mhz": 400,
+          "sclk_peak_mhz": 400,
+          "mclk_avg_mhz": 1200,
+          "mclk_peak_mhz": 1200,
+          "gpu_busy_avg_pct": 0,
+          "gpu_temp_peak_c": 45.0,
+          "cpu_avg_mhz": 2331.2,
+          "cpu_peak_mhz": 2951.9,
+          "cpu_temp_peak_c": 76.4
+        }
+      },
+      "glxgears": {
+        "fps_samples": [
+          6463.5
+        ],
+        "fps": 6463.5,
+        "hw": {
+          "sclk_avg_mhz": 1746.4,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 810.5,
+          "mclk_peak_mhz": 1200,
+          "gpu_busy_avg_pct": 27.0,
+          "gpu_temp_peak_c": 48.0,
+          "cpu_avg_mhz": 2255.1,
+          "cpu_peak_mhz": 3975.7,
+          "cpu_temp_peak_c": 76.4
+        }
+      },
+      "ffmpeg_cpu": {
+        "frames": 900,
+        "wall_s": 7.477,
+        "rtime_s": 7.225,
+        "fps": 124.6,
+        "hw": {
+          "sclk_avg_mhz": 424,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 1192,
+          "mclk_peak_mhz": 1200,
+          "gpu_busy_avg_pct": 4.5,
+          "gpu_temp_peak_c": 46.0,
+          "cpu_avg_mhz": 1977.1,
+          "cpu_peak_mhz": 3629.1,
+          "cpu_temp_peak_c": 76.0
+        }
+      },
+      "chrome": {
+        "vendor": "Google Inc. (AMD)",
+        "renderer": "ANGLE (AMD, AMD Radeon Graphics (radeonsi renoir ACO), OpenGL ES 3.2)",
+        "webcodecs_h264_hw": true,
+        "webcodecs_vp9_hw": true,
+        "frames": 120,
+        "fps": 125.4,
+        "avg_ms": 7.98,
+        "p50_ms": 7.7,
+        "p95_ms": 9.01,
+        "p99_ms": 10.14,
+        "max_ms": 11.3,
+        "jitter_ms": 0.52,
+        "js_ms": 55.8,
+        "hw": {
+          "sclk_avg_mhz": 1254.5,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 981.8,
+          "mclk_peak_mhz": 1200,
+          "gpu_busy_avg_pct": 29.8,
+          "gpu_temp_peak_c": 55.0,
+          "cpu_avg_mhz": 2792.1,
+          "cpu_peak_mhz": 3818.9,
+          "cpu_temp_peak_c": 76.1
+        }
+      }
+    },
+    "Máx": {
+      "sysfs_state": {
+        "active_profile": "performance",
+        "platform_profile": "performance",
+        "gpu_mode": "auto",
+        "wifi_ps": "on",
+        "cpu_max_khz": "4390414",
+        "cpu_boost": "1",
+        "gpu_sclk_mhz": 400,
+        "gpu_mclk_mhz": 1200
+      },
+      "ping_gateway": {
+        "target": "192.168.68.1",
+        "count": 50,
+        "received": 50,
+        "loss_pct": 0.0,
+        "min_ms": 2.06,
+        "avg_ms": 5.36,
+        "p50_ms": 5.95,
+        "p95_ms": 7.61,
+        "p99_ms": 7.92,
+        "max_ms": 8.21,
+        "jitter_ms": 1.74,
+        "spikes": 0,
+        "spike_thresh_ms": 15.0
+      },
+      "ping_1_1_1_1": {
+        "target": "1.1.1.1",
+        "count": 40,
+        "received": 40,
+        "loss_pct": 0.0,
+        "min_ms": 64.7,
+        "avg_ms": 67.1,
+        "p50_ms": 66.55,
+        "p95_ms": 70.0,
+        "p99_ms": 70.83,
+        "max_ms": 71.3,
+        "jitter_ms": 2.05,
+        "spikes": 40,
+        "spike_thresh_ms": 40.0
+      },
+      "ffmpeg_vaapi": {
+        "frames": 900,
+        "wall_s": 8.745,
+        "rtime_s": 8.54,
+        "fps": 105.4,
+        "hw": {
+          "sclk_avg_mhz": 422.6,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 1193.1,
+          "mclk_peak_mhz": 1200,
+          "gpu_busy_avg_pct": 3.0,
+          "gpu_temp_peak_c": 46.0,
+          "cpu_avg_mhz": 2199.1,
+          "cpu_peak_mhz": 4064.5,
+          "cpu_temp_peak_c": 71.9
+        }
+      },
+      "glxgears": {
+        "fps_samples": [
+          7326.9
+        ],
+        "fps": 7326.9,
+        "hw": {
+          "sclk_avg_mhz": 1414.1,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 810.5,
+          "mclk_peak_mhz": 1200,
+          "gpu_busy_avg_pct": 35.8,
+          "gpu_temp_peak_c": 49.0,
+          "cpu_avg_mhz": 2753.5,
+          "cpu_peak_mhz": 3785.0,
+          "cpu_temp_peak_c": 60.8
+        }
+      },
+      "ffmpeg_cpu": {
+        "frames": 900,
+        "wall_s": 7.65,
+        "rtime_s": 7.5,
+        "fps": 120.0,
+        "hw": {
+          "sclk_avg_mhz": 444.5,
+          "sclk_peak_mhz": 1462,
+          "mclk_avg_mhz": 1200,
+          "mclk_peak_mhz": 1200,
+          "gpu_busy_avg_pct": 9.7,
+          "gpu_temp_peak_c": 48.0,
+          "cpu_avg_mhz": 1983.0,
+          "cpu_peak_mhz": 3949.5,
+          "cpu_temp_peak_c": 82.4
+        }
+      },
+      "chrome": {
+        "vendor": "Google Inc. (AMD)",
+        "renderer": "ANGLE (AMD, AMD Radeon Graphics (radeonsi renoir ACO), OpenGL ES 3.2)",
+        "webcodecs_h264_hw": true,
+        "webcodecs_vp9_hw": true,
+        "frames": 120,
+        "fps": 126.0,
+        "avg_ms": 7.94,
+        "p50_ms": 7.7,
+        "p95_ms": 9.01,
+        "p99_ms": 10.13,
+        "max_ms": 12.8,
+        "jitter_ms": 0.47,
+        "js_ms": 97.5,
+        "hw": {
+          "sclk_avg_mhz": 1333.3,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 966.7,
+          "mclk_peak_mhz": 1200,
+          "gpu_busy_avg_pct": 25.7,
+          "gpu_temp_peak_c": 54.0,
+          "cpu_avg_mhz": 1938.9,
+          "cpu_peak_mhz": 2270.6,
+          "cpu_temp_peak_c": 69.6
+        }
+      }
+    },
+    "Luna": {
+      "sysfs_state": {
+        "active_profile": "performance",
+        "platform_profile": "performance",
+        "gpu_mode": "high",
+        "wifi_ps": "off",
+        "cpu_max_khz": "4390414",
+        "cpu_boost": "1",
+        "gpu_sclk_mhz": 0,
+        "gpu_mclk_mhz": 1333
+      },
+      "ping_gateway": {
+        "target": "192.168.68.1",
+        "count": 50,
+        "received": 50,
+        "loss_pct": 0.0,
+        "min_ms": 2.3,
+        "avg_ms": 5.98,
+        "p50_ms": 5.87,
+        "p95_ms": 10.82,
+        "p99_ms": 15.76,
+        "max_ms": 16.3,
+        "jitter_ms": 2.63,
+        "spikes": 2,
+        "spike_thresh_ms": 15.0
+      },
+      "ping_1_1_1_1": {
+        "target": "1.1.1.1",
+        "count": 40,
+        "received": 40,
+        "loss_pct": 0.0,
+        "min_ms": 65.1,
+        "avg_ms": 67.39,
+        "p50_ms": 67.0,
+        "p95_ms": 70.72,
+        "p99_ms": 71.31,
+        "max_ms": 71.5,
+        "jitter_ms": 2.01,
+        "spikes": 40,
+        "spike_thresh_ms": 40.0
+      },
+      "ffmpeg_vaapi": {
+        "frames": 900,
+        "wall_s": 6.142,
+        "rtime_s": 5.943,
+        "fps": 151.4,
+        "hw": {
+          "sclk_avg_mhz": 1800,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 1333,
+          "mclk_peak_mhz": 1333,
+          "gpu_busy_avg_pct": 0,
+          "gpu_temp_peak_c": 45.0,
+          "cpu_avg_mhz": 2382.2,
+          "cpu_peak_mhz": 3227.5,
+          "cpu_temp_peak_c": 78.1
+        }
+      },
+      "glxgears": {
+        "fps_samples": [
+          6448.2
+        ],
+        "fps": 6448.2,
+        "hw": {
+          "sclk_avg_mhz": 1800,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 1333,
+          "mclk_peak_mhz": 1333,
+          "gpu_busy_avg_pct": 25.4,
+          "gpu_temp_peak_c": 47.0,
+          "cpu_avg_mhz": 2178.7,
+          "cpu_peak_mhz": 2270.4,
+          "cpu_temp_peak_c": 74.8
+        }
+      },
+      "ffmpeg_cpu": {
+        "frames": 900,
+        "wall_s": 7.02,
+        "rtime_s": 6.769,
+        "fps": 133.0,
+        "hw": {
+          "sclk_avg_mhz": 1800,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 1333,
+          "mclk_peak_mhz": 1333,
+          "gpu_busy_avg_pct": 4.7,
+          "gpu_temp_peak_c": 47.0,
+          "cpu_avg_mhz": 2102.9,
+          "cpu_peak_mhz": 3036.4,
+          "cpu_temp_peak_c": 76.8
+        }
+      },
+      "chrome": {
+        "vendor": "Google Inc. (AMD)",
+        "renderer": "ANGLE (AMD, AMD Radeon Graphics (radeonsi renoir ACO), OpenGL ES 3.2)",
+        "webcodecs_h264_hw": true,
+        "webcodecs_vp9_hw": true,
+        "frames": 120,
+        "fps": 129.0,
+        "avg_ms": 7.75,
+        "p50_ms": 7.6,
+        "p95_ms": 8.9,
+        "p99_ms": 9.96,
+        "max_ms": 11,
+        "jitter_ms": 0.46,
+        "js_ms": 99.5,
+        "hw": {
+          "sclk_avg_mhz": 1800,
+          "sclk_peak_mhz": 1800,
+          "mclk_avg_mhz": 1333,
+          "mclk_peak_mhz": 1333,
+          "gpu_busy_avg_pct": 26.1,
+          "gpu_temp_peak_c": 55.0,
+          "cpu_avg_mhz": 2465.2,
+          "cpu_peak_mhz": 4340.8,
+          "cpu_temp_peak_c": 76.9
+        }
+      }
+    }
+  },
+  "restored_state": {
+    "active_profile": "performance",
+    "platform_profile": "performance",
+    "gpu_mode": "high",
+    "wifi_ps": "off",
+    "cpu_max_khz": "4390414",
+    "cpu_boost": "1",
+    "gpu_sclk_mhz": 0,
+    "gpu_mclk_mhz": 1333
+  }
+}

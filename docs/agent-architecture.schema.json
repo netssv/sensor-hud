@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sensor HUD Agent Architecture Schema",
+  "type": "object",
+  "required": ["title", "documentVersion", "lineLimit", "orchestrators", "modules", "edges"],
+  "properties": {
+    "title": { "type": "string" },
+    "documentVersion": { "type": "integer", "minimum": 1 },
+    "lineLimit": { "type": "integer", "minimum": 1, "maximum": 200 },
+    "orchestrators": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["module", "coordinates", "responsibility"],
+        "properties": {
+          "module": { "type": "string" },
+          "coordinates": { "type": "array", "items": { "type": "string" } },
+          "responsibility": { "type": "string" }
+        }
+      }
+    },
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "layer", "files", "responsibility", "dependsOn"],
+        "properties": {
+          "id": { "type": "string" },
+          "layer": { "type": "string", "enum": ["core", "render", "ui", "entry"] },
+          "files": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "responsibility": { "type": "string" },
+          "dependsOn": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "kind"],
+        "properties": {
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "kind": { "type": "string", "enum": ["dependency", "runtime"] }
+        }
+      }
+    }
+  }
+}
